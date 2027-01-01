@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=160&section=header&text=Fedi%20Louhichi&fontSize=42&fontColor=ffffff" width="100%"/>
 
-**Computer Engineering Student**
+**Computer Engineering Student — Embedded Software · Linux · DevOps · Cloud**
 
 <br>
 
-<a href="https://www.linkedin.com/in/TON-LIEN">
+<a href="https://www.linkedin.com/in/fedi-louhichi73">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:fedilouhichi95@gmail.com">
@@ -24,21 +24,32 @@
 
 <br>
 
-
-
 ```bash
 $ neofetch
 
        .--.        fedi@enis
       |o_o |       ----------
       |:_/ |     
-     //   \ \      Education: Computer Engineering, ENIS
+     //   \ \      Education: Computer Engineering, ENIS — Tunisia
     (|     | )     Focus: Embedded Software · DevOps · Cloud
    /'\_   _/`\     Languages: C, C++, Python, Java
    \___)=(___/   
 ```
 
 I'm a Computer Engineering student with a generalist, hands-on foundation — comfortable from low-level C/C++ to deployment pipelines. I run Linux because I like understanding what's actually happening under the hood, not just what's on the surface.
+
+<br>
+
+## Featured Projects
+
+| Project | What it is |
+|---|---|
+| **[problem-solving-lib](https://github.com/fedilouhichi-95/problem-solving-lib)** | Header-only C++17 library of algorithms and data structures — ~44 Catch2 test cases, CI on Linux/macOS/Windows, ASan/UBSan, benchmarks and [documentation](https://fedilouhichi-95.github.io/problem-solving-lib/). |
+| **[bulletin-24](https://github.com/fedilouhichi-95/bulletin-24)** | Server-rendered weather almanac for the 24 Tunisian governorate capitals — Flask, Open-Meteo, WebP, Docker, CI and live deployment on [Render](https://bulletin-24.onrender.com). |
+| **[F1_Agent](https://github.com/fedilouhichi-95/F1_Agent)** | Formula 1 data assistant (PitStop Assistant) — tested Jolpica ingestion pipeline, Supabase schema and RLS. RAG, agents and MCP servers are on the roadmap. |
+| **[tumorgraph](https://github.com/fedilouhichi-95/tumorgraph)** | Work-in-progress medical imaging prototype (Phase 1): FastAPI backend and web dashboard for brain MRI classification and segmentation experiments. |
+
+**Private academic projects — available on request:** a specification-driven cooperative mapping simulation in Python (499 passing tests) and an ESP32 line-following robot in C++/PlatformIO (PID control, sensors, telemetry).
 
 <br>
 
@@ -52,12 +63,15 @@ I'm a Computer Engineering student with a generalist, hands-on foundation — co
 
 <br>
 
-## GitHub Stats
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=fedilouhichi-95&show_icons=true&theme=tokyonight&hide_title=true&count_private=true" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=fedilouhichi-95&theme=tokyonight&hide_border=true" height="165"/>
+
+<br>
+
+<img src="https://raw.githubusercontent.com/fedilouhichi-95/fedilouhichi-95/output/github-contribution-grid-snake.svg" alt="Contribution graph snake" width="100%"/>
 
 </div>
 
@@ -65,7 +79,7 @@ I'm a Computer Engineering student with a generalist, hands-on foundation — co
 
 <div align="center">
 
-### Open to summer internship opportunities in Embedded Systems, IoT, DevOps, or Cloud Engineering
+### Open to internship opportunities in Embedded Systems, IoT, DevOps, or Cloud Engineering
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" width="100%"/>
 
